@@ -1,0 +1,38 @@
+# STM32CubeIDE build output
+**/Debug/
+**/Release/
+**/build/
+
+# Compiled embedded files
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# STM32CubeIDE workspace metadata
+.metadata/
+RemoteSystemsTempFiles/
+
+# VS Code local settings
+.vscode/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# Flight and test logs
+*.BIN
+*.log
+*.tlog
